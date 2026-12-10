@@ -1,5 +1,16 @@
 # Change Log
 
+## [0.1.16](https://github.com/main-branch/track_open_instances/compare/v0.1.15...v0.1.16) (2026-12-10)
+
+
+### Other Changes
+
+* Add CLAUDE.md telling agents not to commit or push to main ([f6c20ba](https://github.com/main-branch/track_open_instances/commit/f6c20ba655e181603a0ae8b0998de892922583a9))
+* **dependencies:** Update dependencies for all GitHub Actions workflows ([28054b9](https://github.com/main-branch/track_open_instances/commit/28054b909bb182ba4fb501fb533526a0fd456f37))
+* Keep .yardopts and the files it names in the gem ([9cd31cf](https://github.com/main-branch/track_open_instances/commit/9cd31cf3f2cb9f987ab4246b527d323850c72786))
+* Package only runtime files in the gem ([d0074c9](https://github.com/main-branch/track_open_instances/commit/d0074c92a9cf7b23cf9008e1e628dbe53d87ffb8))
+* **rubocop:** Fix rubocop offenses from new cops ([b43b688](https://github.com/main-branch/track_open_instances/commit/b43b688de97cec21e0282f4cdd2d2f1fe300ac7f))
+
 ## [0.1.15](https://github.com/main-branch/track_open_instances/compare/v0.1.14...v0.1.15) (2025-04-17)
 
 
