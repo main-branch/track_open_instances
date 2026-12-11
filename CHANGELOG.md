@@ -1,5 +1,13 @@
 # Change Log
 
+## [0.1.17](https://github.com/main-branch/track_open_instances/compare/v0.1.16...v0.1.17) (2026-12-11)
+
+
+### Other Changes
+
+* Add a single check that fails when any build fails ([2c3b0f5](https://github.com/main-branch/track_open_instances/commit/2c3b0f588fdecbab3cd7bfd6206284610892b8b1))
+* Test on Ruby 4.0 instead of 3.4 ([1cba076](https://github.com/main-branch/track_open_instances/commit/1cba076d7a63a62f8fa482f764163de2c18d1a7f))
+
 ## [0.1.16](https://github.com/main-branch/track_open_instances/compare/v0.1.15...v0.1.16) (2026-12-10)
 
 
