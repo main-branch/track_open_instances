@@ -13,6 +13,6 @@ Metrics/AbcSize:
     - "spec/**/*_spec.rb"
 
 AllCops:
-  # Pin this project to Ruby 3.1 in case the shared config above is
-  # upgraded to 3.2 or later.
-  TargetRubyVersion: 3.1
+  # Pin this project to Ruby 3.3 in case the shared config above is
+  # upgraded to 3.4 or later.
+  TargetRubyVersion: 3.3

@@ -17,10 +17,10 @@ Gem::Specification.new do |spec|
 
   spec.license = 'MIT'
 
-  spec.required_ruby_version = '>= 3.1.0'
+  spec.required_ruby_version = '>= 3.3.0'
   spec.requirements = [
     'Platform: Mac, Linux, or Windows',
-    'Ruby: MRI 3.1 or later, TruffleRuby 24 or later, or JRuby 9.4 or later'
+    'Ruby: MRI 3.3 or later, TruffleRuby 24.2 or later, or JRuby 10.0 or later'
   ]
 
   spec.metadata['allowed_push_host'] = 'https://rubygems.org'
