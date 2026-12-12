@@ -1,10 +1,15 @@
 # frozen_string_literal: true
 
-Kernel.load('lib/track_open_instances/version.rb')
+# Read the version from the file's text. Requiring the file here would load it
+# before SimpleCov starts, leaving it out of the coverage report.
+gem_name = File.basename(__FILE__, '.gemspec')
+version_file = File.expand_path("lib/#{gem_name.tr('-', '/')}/version.rb", __dir__)
+version = File.read(version_file)[/^\s*VERSION\s*=\s*['"]([^'"]+)['"]/, 1]
+raise "Could not determine the gem version from #{version_file}" if version.nil?
 
 Gem::Specification.new do |spec|
-  spec.name = 'track_open_instances'
-  spec.version = TrackOpenInstances::VERSION
+  spec.name = gem_name
+  spec.version = version
   spec.authors = ['James Couball']
   spec.email = ['jcouball@yahoo.com']
 
