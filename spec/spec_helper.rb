@@ -47,6 +47,6 @@ def pbcopy(arg)
   IO.popen('pbcopy', 'w') { |io| io.puts arg }
 end
 
-SimpleCov::RSpec.start(list_uncovered_lines: ci_build?)
+SimpleCov::RSpec.start(list_uncovered: ci_build? ? :line : false)
 
 require 'track_open_instances'

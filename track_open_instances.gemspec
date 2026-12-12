@@ -17,10 +17,10 @@ Gem::Specification.new do |spec|
 
   spec.license = 'MIT'
 
-  spec.required_ruby_version = '>= 3.1.0'
+  spec.required_ruby_version = '>= 3.3.0'
   spec.requirements = [
     'Platform: Mac, Linux, or Windows',
-    'Ruby: MRI 3.1 or later, TruffleRuby 24 or later, or JRuby 9.4 or later'
+    'Ruby: MRI 3.3 or later, TruffleRuby 24.2 or later, or JRuby 10.0 or later'
   ]
 
   spec.metadata['allowed_push_host'] = 'https://rubygems.org'
@@ -56,9 +56,9 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'rake', '~> 13.2'
   spec.add_development_dependency 'rspec', '~> 3.13'
   spec.add_development_dependency 'rubocop', '~> 1.75'
-  spec.add_development_dependency 'simplecov', '~> 0.22'
+  spec.add_development_dependency 'simplecov', '~> 1.0'
   spec.add_development_dependency 'simplecov-json', '~> 0.2'
-  spec.add_development_dependency 'simplecov-rspec', '~> 0.4'
+  spec.add_development_dependency 'simplecov-rspec', '~> 1.1'
 
   unless RUBY_PLATFORM == 'java'
     spec.add_development_dependency 'redcarpet', '~> 3.6'
