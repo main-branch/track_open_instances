@@ -66,6 +66,14 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'simplecov-rspec', '~> 0.4'
 
   unless RUBY_PLATFORM == 'java'
+    # YARD requires irb/notifier. irb stopped being a default gem in Ruby 4.0, where
+    # Ruby warns when a gem in the bundle requires it without declaring it.
+    spec.add_development_dependency 'irb', '~> 1.16'
+
+    # On Windows, irb loads reline's Windows console support, which requires fiddle.
+    # fiddle also stopped being a default gem in Ruby 4.0.
+    spec.add_development_dependency 'fiddle', '~> 1.1' if Gem.win_platform?
+
     spec.add_development_dependency 'redcarpet', '~> 3.6'
     spec.add_development_dependency 'yard', '~> 0.9', '>= 0.9.28'
     spec.add_development_dependency 'yardstick', '~> 0.9'
