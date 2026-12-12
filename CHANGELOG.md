@@ -1,5 +1,17 @@
 # Change Log
 
+## [0.1.17](https://github.com/main-branch/track_open_instances/compare/v0.1.16...v0.1.17) (2026-12-12)
+
+
+### Other Changes
+
+* Add .gitattributes to check out files with LF line endings ([5e5dd08](https://github.com/main-branch/track_open_instances/commit/5e5dd089de45060c58527cf5cc74e4c9aaea2421))
+* Add a single check that fails when any build fails ([2c3b0f5](https://github.com/main-branch/track_open_instances/commit/2c3b0f588fdecbab3cd7bfd6206284610892b8b1))
+* Add irb as a development dependency ([86391c9](https://github.com/main-branch/track_open_instances/commit/86391c9098431081831a15e81d22bb12e98a1412))
+* Read the gem version without loading version.rb ([65d6408](https://github.com/main-branch/track_open_instances/commit/65d6408cd5dba20d17d6b8989e3d38dddf56b742))
+* Require main_branch_shared_rubocop_config 0.1.4 or later ([480ff5e](https://github.com/main-branch/track_open_instances/commit/480ff5e1df02f7ac9dd0d63ac4cc87170f3b0cd6))
+* Test on Ruby 4.0 instead of 3.4 ([1cba076](https://github.com/main-branch/track_open_instances/commit/1cba076d7a63a62f8fa482f764163de2c18d1a7f))
+
 ## [0.1.16](https://github.com/main-branch/track_open_instances/compare/v0.1.15...v0.1.16) (2026-12-10)
 
 
